@@ -1,3 +1,9 @@
+## [3.3.1](https://github.com/glandais/elevation/compare/v3.3.0...v3.3.1) (2026-12-20)
+
+### Bug Fixes
+
+* **deps:** require sharp 0.35.6 or later ([ebee00a](https://github.com/glandais/elevation/commit/ebee00ac77a4c955f7a46232e1e9c7a6309a045c))
+
 # [3.3.0](https://github.com/glandais/elevation/compare/v3.2.4...v3.3.0) (2026-09-18)
 
 
